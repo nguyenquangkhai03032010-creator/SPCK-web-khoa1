@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detective Conan</title>
+     <style>
+        body {
+            background-color: #f9f9f9;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        header {
+            color: black;
+            padding: 30px;
+
+
+        }
+        nav a{
+            padding: 20px;
+            color: white;
+            text-align: center;
+            display: inline;
+/* tìm a nằm trong nav */
+        }
+        nav a:hover {
+            background: red;
+            text-align: center;
+            display: inline;
+        }
+        img {
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+        <!-- Trang web có 3 phần: header, container, footer
+        Trong các phần đó có thể có các phần nhỏ hơn, thg dùng div để chia nhóm -->
+     <header>
+        <!-- img là thẻ hình ảnh, không có thẻ đóng -->
+        <img style="width: 500px; height: 250px;" src="image\images.jpg"/>
+        <!-- nav là menu, dùng để tạo phần điều hướng trang web -->
+        <nav>
+            <!-- a là thẻ liên kết, dùng để chuyển từ trang web a sang web b 
+             chưa biết liên kết đến web nào thì href="#"-->
+             <a href="https://thamtu-conan.blogspot.com/search/label/Conan%20T%E1%BA%ADp%201" target="_blank" style="color: blue;"> Detective Conan</a>
+             <a href="https://nettruyen.net.vn/truyen/thanh-guom-diet-quy-8164/" target="_blank" style="color: blue;"> Demon Slayer</a>
+             <a href="https://truyenqqgo.com/truyen-tranh/hom-nay-toi-hoa-kaiju-10054.html" target="_blank" style="color: blue;"> Kaiju no.8</a>
+             <a href="https://nettruyenhe.com/truyen-tranh/chainsaw-man-tho-san-quy-3000029354" target="_blank" style="color: blue;">Chainsawman</a>
+        </nav>
+     </header>   
+     <!-- div class có container sẽ chứa toàn bộ nội dung của trang web -->
+     <div class="container">
+        <!-- thẻ ul: Danh sách không có thứ tự -->
+         <div>
+            <h2>Danh sách truyện yêu thích</h2>
+            <ul style="color: darkblue;">
+                <li>Detective Conan</li>
+                <li>Kaiju no 8</li>
+                <li>Demon Slayer</li>
+                <li>Chainsawman</li>
+            </ul>
+        </div>
+        <!-- thẻ ol là Danh sách có thứ tự -->
+         <h2>Danh sách liên kết để đọc truyện</h2>
+         <ol style="color: red;">
+            <li><a href="https://thamtu-conan.blogspot.com/search/label/Conan%20T%E1%BA%ADp%201" target="_blank" style="color: red;" style="color: red;">Detective Conan</a></li>
+            <li> <a href="https://nettruyen.net.vn/truyen/thanh-guom-diet-quy-8164/" target="_blank" style="color: red;"> Demon Slayer</a></li>
+            <li><a href="https://truyenqqgo.com/truyen-tranh/hom-nay-toi-hoa-kaiju-10054.html" target="_blank" style="color: red;"> Kaiju no.8</a></li>
+            <li><a href="https://nettruyenhe.com/truyen-tranh/chainsaw-man-tho-san-quy-3000029354" target="_blank" style="color: red;" style="color: red;">Chainsawman</a></li>
+         </ol>
+     </div>
+
+     <footer>
+        <!-- thẻ p để viết văn bản -->
+         <p style="color: red;">Hãy đọc truyện nhiều lên vì nó rất hay</p>
+         <a href="https://i.pinimg.com/originals/10/5d/5c/105d5ce5f8cf1ee3f93bc657c21c59d8.jpg" target="_blank" style="color: blue;">Nhấn vô đi :)))</a>
+     </footer>
+</body>
+</html>

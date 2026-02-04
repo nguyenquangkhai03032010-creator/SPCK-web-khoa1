@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* Class */
+        /* .content {
+            color: red
+        }
+        /* ID */
+        /* #tieude, #noidung{
+            color: green
+        } */
+        /* Thẻ - Tag */
+        /*h1, p {
+            color: orange
+        } */
+        div h1 {
+
+        }
+        .container h1 {
+            
+        }
+    </style>
+</head>
+<body>
+    <!-- Có 3 loại CSS: Inline, Internal, External
+     Độ ưu tiên cao nhất: Inline 
+     Độ ưu tiên thứ 2: Internal
+     Độ ưu tiên thứ 3: External -->
+
+      <!-- Mức độ ưu tiên của Selector
+     Độ ưu tiên cao nhất: ID
+     Độ ưu tiên thứ 2: Class
+     Độ ưu tiên thứ 3: Thẻ - Tag -->
+
+    <h1 class="content">Tiêu đề 1</h1>
+    <div>
+        <h1 class="content">Tiêu đề</h1>
+    </div>
+    <div class="container">
+        <h1 class="content">Tiêu đề</h1>
+        <p>Nội dung</p>
+    </div>
+</body>
+</html>
+Position
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .static {
+            position: static;
+            background: lightblue;
+            /* Không dùng được top, left, bottom, right */
+        }
+
+        .relative {
+            position: relative;
+            background: lightgreen;
+            top: 30px;
+            left: 50px;
+        }
+
+        .container {
+            position: relative;
+            top: 100px;
+            left: 100px;
+            width: 200px;
+            height: 200px;
+            background: pink;
+        }
+        .absolute {
+            position: absolute;
+            top: 30px;
+            left: 50px;
+            background: orange;
+        }
+
+        .fixed {
+            position: fixed;
+            top: 0;
+            right: 0;
+            background: red;
+        }
+    </style>
+</head>
+<body>
+    <!-- Có 3 loại CSS: Inline, Internal, External
+     Độ ưu tiên cao nhất: Inline 
+     Độ ưu tiên thứ 2: Internal
+     Độ ưu tiên thứ 3: External -->
+
+      <!-- Mức độ ưu tiên của Selector
+     Độ ưu tiên cao nhất: ID
+     Độ ưu tiên thứ 2: Class
+     Độ ưu tiên thứ 3: Thẻ - Tag -->
+
+    <!-- Position trong CSS -->
+    <!-- 4 loại position chính -->
+    <!-- Static (mặc định, tĩnh, đứng yên) -->
+    <div class="box static">Static</div>
+
+    <!-- Relative (tương đối - vẫn đứng 1 chỗ và có thể xê dịch 1 chút) -->
+    <div class="box relative">Relative</div>
+
+    <!-- Absolute (tuyệt đối - không đứng tại chỗ, bám vào div ngoài) -->
+    <div class="container">
+        <div class="box absolute">Absolute</div>
+    </div>
+
+    <div class="container">
+        <div class="box absolute">Absolute</div>
+    </div>
+
+    <div class="container">
+        <div class="box absolute">Absolute</div>
+    </div>
+
+    <div class="container">
+        <div class="box absolute">Absolute</div>
+    </div>
+
+    <div class="container">
+        <div class="box absolute">Absolute</div>
+    </div>
+
+    <div class="container">
+        <div class="box absolute">Absolute</div>
+    </div>
+
+    <!-- Fixed (cố định - đứng đúng 1 chỗ, cuộn trang cũng không di chuyển) -->
+    <div class="box fixed">Fixed</div>
+</body>
+</html>

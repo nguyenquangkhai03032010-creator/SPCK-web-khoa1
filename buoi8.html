@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: bolder;
+        }
+        .FORM {
+            position: absolute; /* canh vị trí theo container */
+            top: 100px; /* đưa lên trên */
+            /* left: 60px; đưa sang ngang */
+            left: 350px; /* đưa ra giữa */
+            transform: translateX(-50%);
+            background: red;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 5px; /* bo tròn */
+            font-weight: bolder; /* in đậm chữ */
+        }
+
+        .OMG {
+            display: flex;
+            justify-content: space-between; /* đẩy 2 bên ra xa nhau */
+            align-items: center; /* căn giữa theo chiều dọc */
+            margin-bottom: 5px;
+        }
+        .Sk {
+            display: flex;
+            justify-content: space-between; /* đẩy 2 bên ra xa nhau */
+            align-items: center; /* căn giữa theo chiều dọc */
+            margin-bottom: 5px;
+            
+        }
+        nav a:hover {
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+        <form action="/submit_form" method="post" class="FORM">
+            <div class="Sk">
+                <h3>Billing Address</h3>
+                <h3>Payment</h3>
+            </div>
+            <div class="OMG">
+                <label for="fname">Full Name</label>
+                <label for="card">Card Accepted</label><br>
+            </div>
+            <input type="text" id="fname" name="fname" placeholder="Enter Your Full Name"><br>
+            <label for="tname">Email</label><br>
+            <input type="email" id="tname" name="tname" placeholder="Email"><br>
+            <label for="address">Address</label><br>
+            <input type="text" id="address" name="address" placeholder="Enter Address"><br>
+            <label for="city">City</label><br>
+            <input type="text" id="city" name="city" placeholder="Enter City"><br>
+            <label for="state">State</label><br>
+            <input type="text" id="state" name="state" placeholder="Enter State"><br>
+            <label for="code">Zip Code</label><br>
+            <input type="text" id="code" name="code" placeholder="Enter Zip Code"><br>
+            <nav>
+                <a><input type="submit" value="Log in" style="background-color: wheat;"></a>
+            </nav>
+        </form>
+</body>
+</html>

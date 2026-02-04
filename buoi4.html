@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            background: pink;
+        }
+        .relative {
+            top: 30px;
+            background: red;
+            left: 50px;
+        }
+    </style>
+</head>
+<body>
+    <!-- có 3 loại CSS: inline, internal, external(độ ưu tiên khi sử dụng style)
+     độ ưu tiên cao nhất: inline
+     độ ưu tiên thứ 2: internal
+     dộ ưu tiên thứ 3: external -->
+
+     <!-- mức độ ưu tiến của Selector:
+      Độ ưu tiên: ID
+      Dộ ưu tiên 2: class
+      Độ ưu tiên 3: Thẻ-Tag -->
+
+      <!-- Position trong CSS
+       4 loại positon chính:
+       - static( mặc định, tĩnh, đứng yên)
+       - relative(tương đối, vẫn đứng 1 chỗ và có thể xe dịch 1 chút)
+       - absolute ( tuyệt đối - không đứng tại chỗ, bám vào div ngoài)
+       - fix (cố định - đứng đúng 1 chỗ, có cuộn trang cũng không di chuyển) -->
+       <div class="container">
+            <div class="box static"> skibidi</div>
+       </div>
+       <div class="relative">
+            <div class="box relative">skibidi</div>
+       </div>
+       <div>
+            <div class ></div>
+       </div>
+</body>
+</html>
